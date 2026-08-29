@@ -1,1 +1,1 @@
-# Quran-Academy
+# Online-Quran-Academy
